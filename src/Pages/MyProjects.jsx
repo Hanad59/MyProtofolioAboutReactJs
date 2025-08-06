@@ -2,7 +2,6 @@ import { Link } from "react-router-dom"
 import myp2 from "../images/Calculator.png"
 import myp4 from "../images/Menu.png"
 import myp3 from "../images/Menu toggle.png"
-import myp5 from "../images/Calculator.png"
 import myp6 from "../images/Menu.png"
 import my7 from "../images/Menu toggle.png"
 
@@ -35,7 +34,7 @@ function Projects(){
                     </div>
 
                     <div className="bg-gray-900 border-2 border-white w-[360px] h-[500px] shadow-lg shadow-gray-300 rounded-lg sm:mb-0 mb-10">
-                        <img className=" w-[360px] h-[300px]" src={myp5} alt="" />
+                        <img className=" w-[360px] h-[300px]" src={myp2} alt="" />
                         <h1 className="text-3xl font-extralight pt-10">Digital watch Project</h1>
                         <p className="text-2xl font-bold pt-4">Lorem ipsum dolor sit amet adipisicing elit.</p>
     

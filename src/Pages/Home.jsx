@@ -3,7 +3,7 @@ import img1 from "../Images/Calculator.png"
 import img2 from "../Images/Menu toggle.png"
 import img3 from "../Images/Menu.png"
 import img4 from "../Images/Seminars-1.jpg"
-import img5 from "../Images/Wednesday-seminar.jpg"
+import img5 from "../Images/Images10.jpg"
 import img6 from "../Images/seminar3.jpg"
 import { Link } from "react-router-dom"
 function Home() {

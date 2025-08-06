@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom"
-import myp2 from "../images/Calculator.png"
-import myp4 from "../images/Menu.png"
-import myp3 from "../images/Menu toggle.png"
-import myp6 from "../images/Menu.png"
-import my7 from "../images/Menu toggle.png"
+import myp2 from "../Images/Calculator.png"
+import myp4 from "../Images/Menu.png"
+import myp3 from "../Images/Menu toggle.png"
+import myp6 from "../Images/Menu.png"
+import my7 from "../Images/Menu toggle.png"
 
 function Projects(){
     return  <div className=" w-full sm:h-[1400px] h-[3400px] relative ">
